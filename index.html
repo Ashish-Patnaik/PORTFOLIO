@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashish Patnaik — Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700;800&family=DM+Sans:wght@400;500;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Grain / noise overlay -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- Floating pill navbar -->
+<nav class="navbar" id="navbar">
+  <a href="#home" class="nav-logo">AP<span class="dot">.</span></a>
+  <ul class="nav-links">
+    <li><a href="#home" class="nav-link active">Home</a></li>
+    <li><a href="#projects" class="nav-link">Projects</a></li>
+    <li><a href="#skills" class="nav-link">Skills</a></li>
+    <li><a href="#experience" class="nav-link">Experience</a></li>
+    <li><a href="#achievements" class="nav-link">Achievements</a></li>
+    <li><a href="#education" class="nav-link">Education</a></li>
+    <li><a href="#contact" class="nav-link">Contact</a></li>
+  </ul>
+  <button class="nav-cta" onclick="window.location.href='#contact'">Let's talk</button>
+  <button class="nav-burger" id="navBurger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" class="mobile-link">Home</a>
+  <a href="#projects" class="mobile-link">Projects</a>
+  <a href="#skills" class="mobile-link">Skills</a>
+  <a href="#experience" class="mobile-link">Experience</a>
+  <a href="#achievements" class="mobile-link">Achievements</a>
+  <a href="#education" class="mobile-link">Education</a>
+  <a href="#contact" class="mobile-link">Contact</a>
+</div>
+
+<!-- HOME -->
+<header class="hero" id="home">
+  <div class="hero-blob blob-1" aria-hidden="true"></div>
+  <div class="hero-blob blob-2" aria-hidden="true"></div>
+
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow reveal">👋 Hey, I'm</p>
+      <h1 class="hero-title">
+        <span class="reveal">Ashish</span>
+        <span class="reveal outline-text">Patnaik</span>
+      </h1>
+      <p class="hero-role reveal">
+        I'm a <span class="typewriter" id="typewriter"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-desc reveal">
+        Voice AI Engineer building low-latency speech pipelines, and a full-stack
+        tinkerer who turns ideas into real, working things. I optimize models,
+        ship side projects that get real users, and I'm always exploring what's next.
+      </p>
+
+      <div class="hero-actions reveal">
+        <a href="#contact" class="btn btn-primary">Hire me <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#projects" class="btn btn-ghost">See my work</a>
+      </div>
+
+      <div class="hero-socials reveal">
+        <a href="https://github.com/Ashish-Patnaik" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/ashishpatnaik2806/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://x.com/ashdebugs" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-portrait reveal">
+      <div class="portrait-frame">
+        <div class="portrait-shape">
+          <img src="Lucky.png" alt="Ashish Patnaik">
+        </div>
+        <span class="sticker sticker-1">AI Enthusiastic✦</span>
+        <span class="sticker sticker-2">Loves Shipping products</span>
+        <span class="sticker sticker-3">Curious about TECH</span>
+      </div>
+    </div>
+  </div>
+
+  <a href="#projects" class="scroll-cue" aria-label="Scroll down">
+    <span>scroll</span>
+    <i class="fa-solid fa-arrow-down"></i>
+  </a>
+</header>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="section-head reveal">
+    <h2 class="section-title">Projects<span class="tag">/work</span></h2>
+    <p class="section-sub">A handful of things I've built, broken, and rebuilt.</p>
+  </div>
+
+  <h3 class="projects-subhead reveal">Featured</h3>
+  <div class="projects-grid">
+
+    <article class="project-card reveal" style="--rot:-2deg; --accent:#7C9CFF;">
+      <div class="project-thumb project-thumb-icon">
+        <img src="./projects img/8.PNG"/>
+      </div>
+      <div class="project-body">
+        <h3>Wall Street of AI Agents</h3>
+        <p class="project-date">June 2026</p>
+        <p>A fully autonomous multi-agent financial simulation with spatial collaboration and dynamic market regimes, built on FastAPI and Phaser.js. Runs a local edge-inference pipeline via llama.cpp with native JSON schema enforcement for zero-hallucination structured output from a 1B-parameter model.</p>
+        <div class="project-stack">
+          <span>Python</span><span>FastAPI</span><span>Phaser.js</span><span>llama.cpp</span><span>Gradio</span><span>SQLite</span>
+        </div>
+        <a href="https://github.com/Ashish-Patnaik/Wall-Street-of-AI-Agents" target="_blank" rel="noopener" class="project-link">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </article>
+
+    <article class="project-card reveal" style="--rot:1.5deg; --accent:#FF5A5F;">
+      <div class="project-thumb project-thumb-icon">
+        <img src="./projects img/9.PNG"/>
+      </div>
+      <div class="project-body">
+        <h3>KokoClone</h3>
+        <p class="project-date">2026</p>
+        <p>A voice cloning architecture built on the Kokoro TTS model for natural, multilingual speech generation. Zero-shot cloning enables high-quality synthesis without any prior speaker training — 70 GitHub stars in 3 weeks, 10+ Hugging Face Space duplicates, and 9,000+ demo visits.</p>
+        <div class="project-stack">
+          <span>Python</span><span>TTS</span><span>Voice AI</span>
+        </div>
+        <a href="https://github.com/Ashish-Patnaik/kokoclone" target="_blank" rel="noopener" class="project-link">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </article>
+
+    <article class="project-card reveal" style="--rot:-1deg; --accent:#7ED9A8;">
+      <div class="project-thumb project-thumb-icon">
+        <img src="./projects img/10.PNG"/>
+      </div>
+      <div class="project-body">
+        <h3>HanaVerse</h3>
+        <p class="project-date">Sept 2025</p>
+        <p>An interactive AI chat interface with a Live2D animated character, Markdown and LaTeX rendering for technical conversations, and TTS for natural voice replies. Scaled to 200+ active users and hit Top 100 on Product Hunt.</p>
+        <div class="project-stack">
+          <span>Flask</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Ollama</span>
+        </div>
+        <a href="https://github.com/Ashish-Patnaik/HanaVerse" target="_blank" rel="noopener" class="project-link">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </article>
+
+  </div>
+
+  <h3 class="projects-subhead projects-subhead-more reveal">More Projects</h3>
+  <div class="projects-grid projects-grid-more">
+
+    <article class="project-card reveal" style="--rot:-2deg; --accent:#FF5A5F;">
+      <div class="project-thumb">
+        <img src="./projects img/1.PNG" alt="Clash in Space screenshot">
+      </div>
+      <div class="project-body">
+        <h3>Clash in Space</h3>
+        <p>A Pygame arcade game where a lone spaceship blasts through waves of meteors.</p>
+        <a href="https://github.com/Ashish-Patnaik/Clash-in-Space" target="_blank" rel="noopener" class="project-link">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </article>
+
+    <article class="project-card reveal" style="--rot:1.5deg; --accent:#FFC93C;">
+      <div class="project-thumb">
+        <img src="./projects img/2.PNG" alt="Expense Tracker screenshot">
+      </div>
+      <div class="project-body">
+        <h3>Expense Tracker</h3>
+        <p>A React + Vite app for tracking income and expenses to make budgeting painless.</p>
+        <a href="https://github.com/Ashish-Patnaik/Expense-Tracker-React-Vite-" target="_blank" rel="noopener" class="project-link">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </article>
+
+    <article class="project-card reveal" style="--rot:-1deg; --accent:#7ED9A8;">
+      <div class="project-thumb">
+        <img src="./projects img/3.PNG" alt="Destination Delights screenshot">
+      </div>
+      <div class="project-body">
+        <h3>Destination Delights</h3>
+        <p>A travel website that helps wanderers discover and plan their favourite destinations.</p>
+        <a href="https://github.com/Ashish-Patnaik/Destination-Delights" target="_blank" rel="noopener" class="project-link">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </article>
+
+    <article class="project-card reveal" style="--rot:2deg; --accent:#7C9CFF;">
+      <div class="project-thumb">
+        <img src="./projects img/4.PNG" alt="Collect Your GamingTools screenshot">
+      </div>
+      <div class="project-body">
+        <h3>🎮 Collect Your GamingTools</h3>
+        <p>Contributed to an e-commerce storefront built for gaming gear and accessories.</p>
+        <a href="https://github.com/Ashish-Patnaik/Collect-your-GamingTools" target="_blank" rel="noopener" class="project-link">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </article>
+
+    <article class="project-card reveal" style="--rot:-1.5deg; --accent:#FF5A5F;">
+      <div class="project-thumb">
+        <img src="./projects img/5.PNG" alt="BuddyTrail screenshot">
+      </div>
+      <div class="project-body">
+        <h3>🏞️ BuddyTrail</h3>
+        <p>Discover destinations, find hotels, and book affordable flights — all in one trip planner.</p>
+        <a href="https://github.com/Ashish-Patnaik/BuddyTrail" target="_blank" rel="noopener" class="project-link">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </article>
+
+    <article class="project-card reveal" style="--rot:1deg; --accent:#FFC93C;">
+      <div class="project-thumb">
+        <img src="./projects img/6.PNG" alt="SwapReads screenshot">
+      </div>
+      <div class="project-body">
+        <h3>SwapReads</h3>
+        <p>Connect, exchange, explore — a platform for book lovers to swap and discover new reads.</p>
+        <a href="https://github.com/Ashish-Patnaik/SwapReads" target="_blank" rel="noopener" class="project-link">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </article>
+
+    <article class="project-card reveal" style="--rot:-2deg; --accent:#7ED9A8;">
+      <div class="project-thumb">
+        <img src="./projects img/7.PNG" alt="Alien Invasion Defense screenshot">
+      </div>
+      <div class="project-body">
+        <h3>Alien Invasion Defense 🛸</h3>
+        <p>A fast-paced space shooter — defend your base from waves of alien invaders.</p>
+        <a href="https://github.com/Ashish-Patnaik/Alien-Invasion-Defense" target="_blank" rel="noopener" class="project-link">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section section-alt">
+  <div class="section-head reveal">
+    <h2 class="section-title">Skills<span class="tag">/toolbox</span></h2>
+    <p class="section-sub">What I reach for when I'm building something new.</p>
+  </div>
+
+  <div class="skills-categories reveal">
+    <div class="skill-category">
+      <h4>Languages</h4>
+      <div class="skills-grid">
+        <div class="skill-chip"><i class="fa-brands fa-python"></i><span>Python</span></div>
+        <div class="skill-chip"><i class="fa-solid fa-code"></i><span>C++</span></div>
+        <div class="skill-chip"><i class="fa-solid fa-c"></i><span>C</span></div>
+        <div class="skill-chip"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+        <div class="skill-chip"><i class="fa-brands fa-java"></i><span>Java</span></div>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <h4>Web &amp; Backend</h4>
+      <div class="skills-grid">
+        <div class="skill-chip"><i class="fa-brands fa-html5"></i><span>HTML</span></div>
+        <div class="skill-chip"><i class="fa-brands fa-css3-alt"></i><span>CSS</span></div>
+        <div class="skill-chip"><i class="fa-brands fa-react"></i><span>ReactJS</span></div>
+        <div class="skill-chip"><i class="fa-solid fa-flask"></i><span>Flask</span></div>
+        <div class="skill-chip"><i class="fa-solid fa-bolt"></i><span>FastAPI</span></div>
+        <div class="skill-chip"><i class="fa-solid fa-server"></i><span>REST APIs</span></div>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <h4>AI / ML &amp; Tools</h4>
+      <div class="skills-grid">
+        <div class="skill-chip"><i class="fa-solid fa-robot"></i><span>Ollama</span></div>
+        <div class="skill-chip"><i class="fa-solid fa-layer-group"></i><span>Transformers</span></div>
+        <div class="skill-chip"><i class="fa-solid fa-gauge-high"></i><span>Unsloth</span></div>
+        <div class="skill-chip"><i class="fa-brands fa-github"></i><span>Git / GitHub</span></div>
+        <div class="skill-chip"><i class="fa-solid fa-face-smile"></i><span>Hugging Face</span></div>
+        <div class="skill-chip"><i class="fa-solid fa-table"></i><span>pandas / NumPy</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- marquee with interest card content -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>BUILD FAST ✦ BREAK THINGS ✦ SHIP OFTEN ✦ STAY CURIOUS ✦ VOICE AI ENGINEER @ ONEINBOX.AI ✦ BENCHMARKING TTS / ASR MODELS ✦ MENTORING @ JWOC ✦ </span>
+      <span>BUILD FAST ✦ BREAK THINGS ✦ SHIP OFTEN ✦ STAY CURIOUS ✦ VOICE AI ENGINEER @ ONEINBOX.AI ✦ BENCHMARKING TTS / ASR MODELS ✦ MENTORING @ JWOC ✦ </span>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+  <div class="section-head reveal">
+    <h2 class="section-title">Experience<span class="tag">/journey</span></h2>
+    <p class="section-sub">Programs and communities I've contributed to.</p>
+  </div>
+
+  <div class="timeline exp-timeline">
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <span class="timeline-year">Jan 2026 — June 2026</span>
+        <h3>Voice AI Engineer Intern</h3>
+        <p class="exp-company">OneInbox.ai (Techstars '25) · Remote</p>
+        <ul class="exp-points">
+          <li>Built and optimized AI-powered voice automation systems for real-world, enterprise-grade applications.</li>
+          <li>Reduced LLM API costs by 94% by replacing GPT APIs with optimized low-latency SLM deployments.</li>
+          <li>Benchmarked TTS and ASR models and deployed SLMs for scalable, production-grade voice agent pipelines.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <span class="timeline-year">Nov 2024 — Dec 2024</span>
+        <h3>Open-Source Contributor</h3>
+        <p class="exp-company">Hacktoberfest · Remote</p>
+        <ul class="exp-points">
+          <li>Contributed to open-source projects by understanding existing codebases, fixing issues, and improving functionality.</li>
+          <li>Gained hands-on experience with version control and collaborative development workflows.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="section section-alt">
+  <div class="section-head reveal">
+    <h2 class="section-title">Achievements<span class="tag">/wins</span></h2>
+    <p class="section-sub">Hackathons, mentorship, and a few good results.</p>
+  </div>
+
+  <div class="achievements-grid">
+    <article class="achieve-card reveal" style="--rot:-2deg; --accent:#FFC93C;">
+      <i class="fa-solid fa-trophy"></i>
+      <h3>Winner — Kaspathon</h3>
+      <p class="achieve-tag">Best UI/UX</p>
+      <p>Built KaspaStream, a project recognized for its interface and user experience.</p>
+    </article>
+
+    <article class="achieve-card reveal" style="--rot:1.5deg; --accent:#7ED9A8;">
+      <i class="fa-solid fa-people-group"></i>
+      <h3>Mentor — JWoC</h3>
+      <p class="achieve-tag">Jabalpur Winter of Code</p>
+      <p>Guided contributors through code reviews and open-source best practices.</p>
+    </article>
+
+    <article class="achieve-card reveal" style="--rot:-1deg; --accent:#FF5A5F;">
+      <i class="fa-solid fa-robot"></i>
+      <h3>Rank 7/60 — Autonomous Apes Hackathon</h3>
+      <p class="achieve-tag">Trading Agent</p>
+      <p>Built an automated trading AI agent that achieved a $29,986 simulated profit.</p>
+    </article>
+
+    <article class="achieve-card reveal" style="--rot:2deg; --accent:#7C9CFF;">
+      <i class="fa-solid fa-medal"></i>
+      <h3>Finalist — Hacknode India</h3>
+      <p class="achieve-tag">400+ Teams</p>
+      <p>Selected as a finalist among more than 400 competing teams nationwide.</p>
+    </article>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section">
+  <div class="section-head reveal">
+    <h2 class="section-title">Education<span class="tag">/timeline</span></h2>
+    <p class="section-sub">The road so far.</p>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <span class="timeline-year">Aug 2024 — May 2028</span>
+        <h3>BTech, Information Technology</h3>
+        <p>Maharaja Surajmal Institute of Technology · CGPA: 8.81</p>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <span class="timeline-year">2022 — 2023</span>
+        <h3>Class XIIth</h3>
+        <p>Delhi Jain Public Sr. Sec School</p>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <span class="timeline-year">2020 — 2021</span>
+        <h3>Class Xth</h3>
+        <p>Delhi Jain Public Sr. Sec School</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact-section">
+  <div class="section-head reveal">
+    <h2 class="section-title">Contact<span class="tag">/say hi</span></h2>
+    <p class="section-sub">Got a project, an idea, or just want to say hey? I'm around.</p>
+  </div>
+
+  <div class="contact-grid">
+    <a href="mailto:ashishpatnaik2806@gmail.com" class="contact-card reveal" style="--rot:-2deg; --accent:#FF5A5F;">
+      <i class="fa-solid fa-envelope"></i>
+      <h3>Email</h3>
+      <p>ashishpatnaik2806@gmail.com</p>
+    </a>
+
+    <a href="https://github.com/Ashish-Patnaik" target="_blank" rel="noopener" class="contact-card reveal" style="--rot:1.5deg; --accent:#FFC93C;">
+      <i class="fa-brands fa-github"></i>
+      <h3>GitHub</h3>
+      <p>@Ashish-Patnaik</p>
+    </a>
+
+    <a href="https://www.linkedin.com/in/ashishpatnaik2806/" target="_blank" rel="noopener" class="contact-card reveal" style="--rot:-1deg; --accent:#7ED9A8;">
+      <i class="fa-brands fa-linkedin"></i>
+      <h3>LinkedIn</h3>
+      <p>ashishpatnaik2806</p>
+    </a>
+
+    <a href="https://x.com/ashdebugs" target="_blank" rel="noopener" class="contact-card reveal" style="--rot:2deg; --accent:#7C9CFF;">
+      <i class="fa-brands fa-twitter"></i>
+      <h3>Twitter</h3>
+      <p>@AshishPatnaik_</p>
+    </a>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>Made with <span class="heart">♥</span> by Ashish Patnaik</p>
+  <a href="#home" class="footer-top">Back to top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
